@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>影の湯宿 ヤナアリスの森</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css?v=seat-thin-leaf4-1" />
+  </head>
+  <body>
+    <main id="game-shell" aria-label="影の湯宿 ヤナアリスの森">
+      <canvas id="game-canvas"></canvas>
+      <div class="mist mist-a"></div>
+      <div class="mist mist-b"></div>
+      <section id="hud" aria-live="polite">
+        <div class="hud-title">影の湯宿 ヤナアリスの森</div>
+        <div id="memory-count">夢片 0 / 6</div>
+        <div id="place-name">ヤナアリスの森</div>
+        <div id="dream-line"></div>
+      </section>
+      <div id="mode-controls" aria-label="表示モード">
+        <button id="view-toggle" type="button" aria-label="軸測図法に切り替え" aria-pressed="true">透視</button>
+        <button id="color-toggle" type="button" aria-label="白黒モードに切り替え" aria-pressed="false">カラー</button>
+      </div>
+      <nav id="touch-controls" aria-label="移動">
+        <button type="button" data-dir="up" aria-label="上">▲</button>
+        <button type="button" data-dir="left" aria-label="左">◀</button>
+        <button type="button" data-dir="right" aria-label="右">▶</button>
+        <button type="button" data-dir="down" aria-label="下">▼</button>
+      </nav>
+    </main>
+    <script src="./game.js?v=seat-thin-leaf4-1"></script>
+  </body>
+</html>
